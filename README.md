@@ -408,6 +408,7 @@ See also the section about CEO
 ### Funding
 
 - [Don’t Take VC Funding - It Will Destroy Your Company](https://www.eidel.io/2023/07/09/vc-funding/)
+- [Model ownership across two funding rounds](https://creditable.vc/guide/startup-equity-dilution). Enter share counts or a valuation and see how an option pool and a second round affect the same shareholder.
 
 > Money is like gasoline on a road trip. You don't want to run out of gas on your trip, but you’re not doing a tour of gas stations.
 
